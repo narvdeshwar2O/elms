@@ -39,7 +39,7 @@ export function ErpSidebar({ onClose }: { onClose: () => void }) {
   return (
     <div className="flex h-full flex-col bg-blue-950 text-blue-50">
       <div className="flex h-20 items-center justify-between px-4 border-b border-white/10">
-        <BrandLogo variant="light" size="md" href="/erp" compact />
+        <BrandLogo variant="light" size="md" href="/erp" />
         <button onClick={onClose} className="lg:hidden rounded-lg p-1.5 text-blue-200 hover:bg-white/10" aria-label="Close navigation">
           <X className="size-5" />
         </button>

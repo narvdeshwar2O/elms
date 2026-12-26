@@ -24,13 +24,13 @@ export function ErpTopbar({ onOpenMenu }: { onOpenMenu: () => void }) {
           <Menu className="size-4" />
         </button>
         <div className="min-w-0">
-          <p className="text-xs sm:text-sm font-bold text-slate-900 truncate">{t.brand.name}</p>
+          <p className="text-xs sm:text-sm font-bold text-slate-900 truncate">{t.brand.fullName}</p>
           <p className="text-[11px] text-blue-700 font-medium hidden md:block truncate">{t.erp.headerSub}</p>
         </div>
       </div>
 
       <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-        <LanguageSwitcher variant="light" />
+        <LanguageSwitcher variant="light" className="hidden sm:inline-flex" />
         <label className="hidden md:flex items-center gap-2 text-xs text-slate-600">
           <span className="font-medium">{t.erp.previewRole}</span>
           <select

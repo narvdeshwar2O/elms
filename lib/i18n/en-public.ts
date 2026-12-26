@@ -1,7 +1,7 @@
 export const EN_PUBLIC = {
   brand: {
     name: "Kamla Nursing",
-    sub: "Paramedical Institute",
+    sub: "and Paramedical Institute",
     fullName: "Kamla Nursing and Paramedical Institute, Goraha, Kasganj",
   },
   nav: {
