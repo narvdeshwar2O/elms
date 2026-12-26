@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { BrandLogo } from "@/components/brand-logo";
 import { FooterMapCard } from "@/components/footer/map-card";
+import { FooterSocialLinks } from "@/components/footer/social-links";
 import { useSiteCopy } from "@/lib/cms-store";
 
 export function SiteFooter() {
@@ -18,6 +19,7 @@ export function SiteFooter() {
           <p className="text-xs font-semibold tracking-wider text-sky-300 uppercase">
             Care • Compassion • Excellence
           </p>
+          <FooterSocialLinks />
         </div>
 
         <div className="lg:col-span-2 space-y-3">
