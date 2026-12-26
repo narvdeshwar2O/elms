@@ -26,6 +26,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kamla-phi.vercel.app"),
   title: {
     default: "Kamla Nursing & Paramedical Institute, Goraha, Kasganj",
     template: "%s | Kamla Nursing & Paramedical Institute",
@@ -46,14 +47,23 @@ export const metadata: Metadata = {
     apple: "/logo.jpg",
   },
   openGraph: {
+    url: "https://kamla-phi.vercel.app",
+    siteName: "Kamla Nursing & Paramedical Institute",
     title: "Kamla Nursing & Paramedical Institute, Goraha, Kasganj",
     description: "GNM (60 Seats) & B.Sc. Nursing (60 Seats) — Care • Compassion • Excellence.",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/logo.jpg", alt: "Kamla Nursing and Paramedical Institute Logo" }],
+    images: [
+      {
+        url: "/logo.jpg",
+        width: 600,
+        height: 600,
+        alt: "Kamla Nursing and Paramedical Institute Logo",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Kamla Nursing & Paramedical Institute",
     description: "GNM (60 Seats) & B.Sc. Nursing (60 Seats) — Goraha, Kasganj.",
     images: ["/logo.jpg"],
