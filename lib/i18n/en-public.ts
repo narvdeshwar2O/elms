@@ -1,0 +1,65 @@
+export const EN_PUBLIC = {
+  brand: {
+    name: "Kamla Nursing",
+    sub: "Paramedical Institute",
+    fullName: "Kamla Nursing and Paramedical Institute, Goraha, Kasganj",
+  },
+  nav: {
+    home: "Home",
+    programs: "Programs",
+    hospital: "Clinical",
+    gallery: "Gallery",
+    faculty: "Faculty",
+    notices: "Notices",
+    admissions: "Admissions",
+    applyNow: "Apply Now",
+    erpPortal: "ERP Portal",
+  },
+  announcement: {
+    badge: "Latest Updates",
+    text: "GNM (60 Seats) & B.Sc. Nursing (60 Seats) admissions counseling updates are live on the Notice Board.",
+  },
+  hero: {
+    badge: "Care • Compassion • Excellence — Goraha, Kasganj",
+    titleStart: "Building Skilled Nursing Leaders with",
+    titleHighlight: "Care & Compassion",
+    desc: "Kamla Nursing and Paramedical Institute, Goraha, Kasganj offers recognized GNM (60 seats) and B.Sc. Nursing (60 seats) programs with practical labs, supervised hospital postings, and an integrated Campus ERP & LMS.",
+    ctaErp: "Open ERP Portal",
+    ctaPrograms: "View Courses (120 Seats)",
+    accred1: "GNM — 60 Annual Seats",
+    accred2: "B.Sc. Nursing — 60 Annual Seats",
+    accred3: "Supervised Clinical Postings",
+    snapshotEyebrow: "Institutional Snapshot",
+    snapshotTitle: "Kamla Nursing at a Glance",
+    liveBadge: "Session 2026–27",
+    portalCardTitle: "Staff & Student ERP Portal",
+    portalCardSub: "Manage students, faculty, fees, notices & clinical logs",
+  },
+  stats: [
+    { label: "Total Annual Seats", value: "120" },
+    { label: "GNM Seats", value: "60" },
+    { label: "B.Sc. Nursing Seats", value: "60" },
+    { label: "Core Programs", value: "2" },
+  ],
+  programs: {
+    eyebrow: "Academic Programs",
+    title: "Nursing & Midwifery Courses at Goraha, Kasganj",
+    subtitle:
+      "Focused, career-ready nursing education combining classroom theory, simulation skill labs, and hands-on clinical training in affiliated hospitals.",
+    inquire: "Inquire Now",
+    items: [
+      {
+        code: "B.Sc. Nursing",
+        duration: "4 Years Full-Time Degree",
+        seats: "60 Seats",
+        desc: "Comprehensive undergraduate nursing degree covering anatomy, physiology, medical-surgical nursing, pediatrics, community health, and midwifery with hospital postings.",
+      },
+      {
+        code: "GNM (General Nursing & Midwifery)",
+        duration: "3 Years Full-Time Diploma",
+        seats: "60 Seats",
+        desc: "Practice-oriented nursing and midwifery diploma preparing students for clinical patient care, maternal & child health, OT support, and community healthcare roles.",
+      },
+    ],
+  },
+} as const;
